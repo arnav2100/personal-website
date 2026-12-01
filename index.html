@@ -497,18 +497,7 @@
     /* The certification card is "inverted": dark in light mode, light in dark mode */
     .card.inverted { background: var(--ink); color: var(--bg); border-color: var(--ink); }
     .card.inverted .kicker { color: var(--orange); }
-
-    .score {
-      display: block;
-      margin-top: 18px;
-      font-family: var(--display);
-      font-weight: 900;
-      font-stretch: 120%;
-      font-size: 44px;
-      line-height: 1;
-    }
-
-    .score small { font-size: 0.45em; opacity: 0.6; }
+    .card.inverted p { color: var(--bg); opacity: 0.7; }  /* soft text that stays readable on the dark card */
 
     .wide-card {
       margin-top: 16px;
@@ -791,7 +780,7 @@
           <div class="card inverted">
             <span class="kicker">Anthropic certification</span>
             <h3>Claude Certified Architect – Foundations</h3>
-            <span class="score">857<small>/1000</small></span>
+            <p>Anthropic · Certified 2026</p>
           </div>
           <div class="card">
             <span class="kicker">Saint Peter's University</span>
@@ -906,12 +895,7 @@
         '<rect width="132" height="132" fill="#3d6bff"/>' +
         '<path d="M32 100 C 72 104, 50 44, 100 34" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/>' +
         '<circle cx="32" cy="100" r="9" fill="#fff"/>' +
-        '<circle cx="100" cy="34" r="10" fill="#16181c" stroke="#fff" stroke-width="4"/>',
-      // Dark, with orange </> code brackets
-      code:
-        '<rect width="132" height="132" fill="#16181c"/>' +
-        '<text x="66" y="80" text-anchor="middle" font-family="Archivo, Arial Black, sans-serif" ' +
-        'font-weight="900" font-size="46" fill="#ff6a3d">&lt;/&gt;</text>'
+        '<circle cx="100" cy="34" r="10" fill="#16181c" stroke="#fff" stroke-width="4"/>'
     };
 
     var projects = [
@@ -935,12 +919,6 @@
               "follow-up with real-time updates.",
         tags: ["AI", "Automation", "Dashboards"],
         thumb: thumbs.route
-      },
-      {
-        title: "Professional portfolio website",
-        text: "Built end to end with Claude Code using structured planning, version control and iterative design.",
-        tags: ["Claude Code", "Git", "HTML & CSS"],
-        thumb: thumbs.code
       }
     ];
 
